@@ -43,7 +43,7 @@ Connect ScrapeAtlas to ChatGPT:  <br/>
 <img src="https://i.imgur.com/HjipCUL.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 <br />
 <br />
-Sanitization complete:  <br/>
+Build the recurring analytics dashboard:  <br/>
 <img src="https://i.imgur.com/K71yaM2.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 <br />
 <br />
