@@ -27,8 +27,8 @@ I’ll walk through how to connect ScrapeAtlas as a ChatGPT plugin, use ChatGPT 
 <p align="center">
 
 <br />
-Select the disk:  <br/>
-<img src="https://i.imgur.com/O26LKa9.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Social media scraping plugin:  <br/>
+<img src="https://i.imgur.com/O26LKa9.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 <br />
 <br />
 Enter the number of passes: <br/>
