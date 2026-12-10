@@ -47,8 +47,8 @@ Build the recurring analytics dashboard:  <br/>
 <img src="https://i.imgur.com/ikFOZ9M.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 <br />
 <br />
-Observe the wiped disk:  <br/>
-<img src="https://i.imgur.com/AeZkvFQ.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
+Review the first dashboard:  <br/>
+<img src="https://i.imgur.com/H8oFhCv.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 </p>
 
 <!--
