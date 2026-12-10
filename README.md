@@ -32,23 +32,23 @@ Social media scraping plugin:  <br/>
 <br />
 <br />
 ScrapeAtlas: <br/>
-<img src="https://i.imgur.com/uNgFCub.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/uNgFCub.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 <br />
 <br />
 Pantry Ai:  <br/>
-<img src="https://i.imgur.com/OoPuhA1.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/OoPuhA1.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 <br />
 <br />
 Connect ScrapeAtlas to ChatGPT:  <br/>
-<img src="https://i.imgur.com/HjipCUL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/HjipCUL.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 <br />
 <br />
 Sanitization complete:  <br/>
-<img src="https://i.imgur.com/K71yaM2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/K71yaM2.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 <br />
 <br />
 Observe the wiped disk:  <br/>
-<img src="https://i.imgur.com/AeZkvFQ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/AeZkvFQ.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 </p>
 
 <!--
