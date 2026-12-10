@@ -5,7 +5,13 @@ Learning how to use Ai to create digital platforms easier
  ### [YouTube Demonstration](https://m.youtube.com/watch?v=mSCdRsI4Rj0&pp=iggUQAFKEFlWV1dMbnNfWTNRcEFJWTQ%3D&ra=m)
 
 <h2>Description</h2>
-Project consists of a simple PowerShell script that walks the user through "zeroing out" (wiping) any drives that are connected to the system. The utility allows you to select the target disk and choose the number of passes that are performed. The PowerShell script will configure a diskpart script file based on the user's selections and then launch Diskpart to perform the disk sanitization.
+In this tutorial, I’ll show you how to use ChatGPT 6 Astra together with ScrapeAtlas to build your own social media analytics dashboard directly inside ChatGPT.
+
+The goal is to create a recurring analytics system that tracks the performance of your content across multiple social platforms, summarizes the results, and visualizes the most important metrics in one place.
+
+As one practical example, I use our cooking app PantryAI and connect its social accounts across platforms like YouTube, Pinterest, Facebook, and others. We use Genviral to publish content to some of these accounts, and then use ScrapeAtlas to retrieve the public performance data.
+
+I’ll walk through how to connect ScrapeAtlas as a ChatGPT plugin, use ChatGPT Work, define the accounts you want to monitor, and create a recurring weekly report.
 <br />
 
 
