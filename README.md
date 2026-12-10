@@ -25,8 +25,8 @@ I’ll walk through how to connect ScrapeAtlas as a ChatGPT plugin, use ChatGPT 
 <h2>Program walk-through:</h2>
 
 <p align="center">
-Launch the utility: <br/>
-<img src=“https://i.imgur.com/QUXlwLa.png” height="80%" width="80%" alt=
+Pantry AI: <br/>
+<img src=“https://i.imgur.com/QUXlwLa.png” height="80%" width="80%" alt="Social Media Analytic Dashboard"
 <br />
 <br />
 Select the disk:  <br/>
