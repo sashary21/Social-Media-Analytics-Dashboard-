@@ -31,8 +31,8 @@ Social media scraping plugin:  <br/>
 <img src="https://i.imgur.com/O26LKa9.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 <br />
 <br />
-Enter the number of passes: <br/>
-<img src="https://i.imgur.com/nCIbXbg.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+ScrapeAtlas: <br/>
+<img src="https://i.imgur.com/uNgFCub.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Confirm your selection:  <br/>
