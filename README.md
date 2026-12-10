@@ -44,7 +44,7 @@ Connect ScrapeAtlas to ChatGPT:  <br/>
 <br />
 <br />
 Build the recurring analytics dashboard:  <br/>
-<img src="https://i.imgur.com/K71yaM2.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
+<img src="https://i.imgur.com/ikFOZ9M.png" height="80%" width="80%" alt="Social Media Analytic Dashboard"/>
 <br />
 <br />
 Observe the wiped disk:  <br/>
