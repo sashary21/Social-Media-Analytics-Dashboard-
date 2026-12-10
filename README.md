@@ -20,9 +20,7 @@ I’ll walk through how to connect ScrapeAtlas as a ChatGPT plugin, use ChatGPT 
 - <b>ScrapeAtlas</b> 
 - <b>Chatgpt</b>
 - <b>PantryAI<b>
-<h2>Environments Used </h2>
 
-- <b>Windows 10</b> (21H2)
 
 <h2>Program walk-through:</h2>
 
